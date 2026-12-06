@@ -1,0 +1,2065 @@
+/* ========================================
+   RÉGLAGES GÉNÉRAUX
+======================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    min-height: 100vh;
+
+    background-color: #12344F;
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* ========================================
+   EN-TÊTE
+======================================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+
+    background-color: #12344F;
+    border-bottom: 4px solid #FFFFFF;
+}
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.navigation {
+    display: flex;
+    align-items: stretch;
+
+    width: 100%;
+    max-width: 1500px;
+    min-height: 72px;
+
+    margin: 0 auto;
+}
+
+/* ========================================
+   LIEN HOME
+======================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 170px;
+
+    padding: 12px 20px;
+
+    color: #FFFFFF;
+
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1;
+    text-decoration: none;
+
+    border-right: 2px solid rgba(255, 255, 255, 0.65);
+}
+
+/* ========================================
+   LIENS DU MENU
+======================================== */
+
+.navigation-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(150px, 1fr));
+
+    flex: 1;
+}
+
+.navigation-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 72px;
+    padding: 10px 16px;
+
+    color: #FFFFFF;
+
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.18);
+
+    transition:
+        background-color 160ms ease,
+        color 160ms ease;
+}
+
+.navigation-links a:last-child {
+    border-right: none;
+}
+
+/* ========================================
+   ÉTATS DES LIENS
+======================================== */
+
+.logo:hover,
+.navigation-links a:hover {
+    background-color: #1B4868;
+}
+
+.logo.active,
+.navigation-links a.active {
+    background-color: #0B283E;
+    box-shadow: inset 0 -4px 0 #FFFFFF;
+}
+
+.logo:focus-visible,
+.navigation-links a:focus-visible {
+    outline: 3px solid #F3C969;
+    outline-offset: -4px;
+}
+
+/* ========================================
+   CONTENEUR PRINCIPAL
+======================================== */
+
+.page-content {
+    width: min(1180px, calc(100% - 48px));
+    min-height: calc(100vh - 76px);
+
+    margin: 0 auto;
+    padding: 60px 0 100px;
+}
+
+.home-page {
+    max-width: 1080px;
+}
+
+/* ========================================
+   CITATION PRINCIPALE
+======================================== */
+
+.hero-quote {
+    max-width: 960px;
+
+    margin: 0 auto;
+    padding: 25px 20px 10px;
+
+    text-align: center;
+}
+
+.quote-original {
+    color: #FFFFFF;
+
+    font-size: clamp(29px, 4vw, 52px);
+    font-weight: 500;
+    line-height: 1.22;
+    letter-spacing: -0.5px;
+}
+
+.quote-translation {
+    margin-top: 18px;
+
+    color: #B9C9D4;
+
+    font-size: clamp(18px, 2.1vw, 25px);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.introduction {
+    max-width: 900px;
+
+    margin: 180px auto 0;
+}
+
+.introduction > p {
+    margin-bottom: 27px;
+
+    color: #F7F9FA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.introduction cite {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+.introduction em {
+    font-style: italic;
+}
+
+/* ========================================
+   APPELS DE NOTES
+======================================== */
+
+.footnote-link {
+    position: relative;
+    top: -0.4em;
+
+    margin-left: 2px;
+
+    color: #9FD8FF;
+
+    font-size: 0.72em;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footnote-link:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.footnote-link:focus-visible {
+    outline: 2px solid #F3C969;
+    outline-offset: 3px;
+}
+
+/* ========================================
+   QUESTION DE RECHERCHE
+======================================== */
+
+.research-question {
+    margin-top: 65px;
+    padding: 32px 38px;
+
+    background-color: #173F5D;
+    border-left: 5px solid #D7ECF7;
+    border-radius: 3px;
+}
+
+.research-question p {
+    margin: 0;
+
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    line-height: 1.75;
+    text-align: left;
+}
+
+/* ========================================
+   ANNONCE DU PLAN
+======================================== */
+
+.plan-announcement {
+    margin-top: 42px;
+    padding: 32px 38px;
+
+    background-color: #173F5D;
+    border-left: 5px solid #D7ECF7;
+    border-radius: 3px;
+}
+
+.plan-announcement h2 {
+    margin-bottom: 16px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.plan-announcement p {
+    margin: 0;
+
+    color: #F7F9FA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+    text-align: left;
+}
+
+/* ========================================
+   VIDÉO YOUTUBE
+======================================== */
+
+.video-section {
+    max-width: 760px;
+
+    margin: 110px auto 0;
+
+    text-align: center;
+}
+
+.video-section h2 {
+    margin-bottom: 25px;
+
+    color: #FFFFFF;
+
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.video-frame {
+    width: min(100%, 640px);
+    aspect-ratio: 16 / 9;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    background-color: #081D2C;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 6px;
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.25);
+}
+
+.video-frame iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: 0;
+}
+
+.video-caption {
+    margin-top: 12px;
+
+    color: #AFC1CC;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* ========================================
+   NOTES ET RÉFÉRENCES
+======================================== */
+
+.footnotes {
+    max-width: 900px;
+
+    margin: 110px auto 20px;
+    padding-top: 35px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.footnotes h2 {
+    margin-bottom: 25px;
+
+    color: #FFFFFF;
+
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.footnotes ol {
+    padding-left: 26px;
+}
+
+.footnotes li {
+    margin-bottom: 18px;
+    padding-left: 8px;
+
+    color: #C5D2DA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footnotes a {
+    color: #9FD8FF;
+    text-underline-offset: 3px;
+}
+
+.footnotes a:hover {
+    color: #FFFFFF;
+}
+
+.back-to-text {
+    display: inline-block;
+
+    margin-left: 7px;
+
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.footnotes li:target {
+    padding: 12px 14px;
+
+    background-color: rgba(159, 216, 255, 0.12);
+    border-radius: 4px;
+}
+
+/* ========================================
+   ÉCRANS MOYENS
+======================================== */
+
+@media screen and (max-width: 1000px) {
+
+    .logo {
+        flex-basis: 130px;
+
+        font-size: 24px;
+    }
+
+    .navigation-links a {
+        padding: 10px 8px;
+
+        font-size: 13px;
+    }
+}
+
+/* ========================================
+   TABLETTES ET TÉLÉPHONES
+======================================== */
+
+@media screen and (max-width: 760px) {
+
+    html {
+        scroll-padding-top: 0;
+    }
+
+    .site-header {
+        position: relative;
+    }
+
+    .navigation {
+        display: block;
+    }
+
+    .logo {
+        width: 100%;
+        min-height: 58px;
+
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .navigation-links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .navigation-links a {
+        min-height: 70px;
+
+        padding: 10px;
+
+        font-size: 13px;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .page-content {
+        width: min(100% - 30px, 1180px);
+        min-height: 650px;
+
+        padding-top: 40px;
+    }
+
+    .hero-quote {
+        padding-top: 15px;
+    }
+
+    .introduction {
+        margin-top: 45px;
+    }
+
+    .introduction > p {
+        font-size: 16px;
+        line-height: 1.75;
+        text-align: left;
+    }
+
+    .research-question,
+    .plan-announcement {
+        padding: 25px 22px;
+    }
+
+    .research-question p {
+        font-size: 18px;
+    }
+
+    .video-section,
+    .footnotes {
+        margin-top: 75px;
+    }
+}
+
+/* ========================================
+   PETITS TÉLÉPHONES
+======================================== */
+
+@media screen and (max-width: 480px) {
+
+    .navigation-links {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation-links a {
+        min-height: 54px;
+    }
+
+    .quote-original {
+        font-size: 27px;
+    }
+
+    .quote-translation {
+        font-size: 17px;
+    }
+
+    .introduction {
+        margin-top: 38px;
+    }
+
+    .research-question,
+    .plan-announcement {
+        padding: 21px 18px;
+    }
+
+    .video-frame {
+        width: 100%;
+    }
+}
+
+
+/* ========================================
+   PAGES D’ARTICLE
+======================================== */
+
+.article-page {
+    max-width: 1080px;
+}
+
+.article-header {
+    max-width: 900px;
+
+    margin: 20px auto 110px;
+
+    text-align: center;
+}
+
+.article-number {
+    margin-bottom: 12px;
+
+    color: #9FD8FF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    letter-spacing: 0.25em;
+}
+
+.article-header h1 {
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.chapter-section {
+    max-width: 900px;
+
+    margin: 0 auto 100px;
+}
+
+.chapter-section > h2 {
+    margin-bottom: 38px;
+    padding-bottom: 14px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 3vw, 33px);
+    font-weight: 500;
+    line-height: 1.3;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.chapter-section > p,
+.comparison-text p {
+    margin-bottom: 27px;
+
+    color: #F7F9FA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.chapter-section cite {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+.text-link {
+    color: #9FD8FF;
+    text-underline-offset: 3px;
+}
+
+.text-link:hover {
+    color: #FFFFFF;
+}
+
+/* ========================================
+   MANGA / MANHUA / MANHWA
+======================================== */
+
+.media-comparison {
+    display: grid;
+    grid-template-columns: minmax(250px, 0.85fr) minmax(0, 1.2fr);
+    gap: 48px;
+    align-items: center;
+
+    margin: 75px 0;
+    padding: 34px;
+
+    background-color: #173F5D;
+    border-radius: 6px;
+}
+
+.media-comparison.image-right {
+    grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.85fr);
+}
+
+.comparison-text h3 {
+    margin-bottom: 20px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.comparison-text p:last-child {
+    margin-bottom: 0;
+}
+
+.comparison-figure {
+    margin: 0;
+}
+
+.comparison-figure img {
+    display: block;
+
+    width: 100%;
+    max-height: 570px;
+
+    object-fit: contain;
+
+    background-color: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+.comparison-figure figcaption,
+.large-site-figure figcaption,
+.two-screenshots figcaption,
+.film-figure figcaption {
+    margin-top: 12px;
+
+    color: #B7C7D1;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* ========================================
+   SÉPARATEUR
+======================================== */
+
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+
+    margin: 95px 0;
+
+    color: #B9DFF4;
+    font-size: 19px;
+}
+
+.section-divider::before,
+.section-divider::after {
+    width: min(250px, 28vw);
+    height: 1px;
+
+    content: "";
+
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+/* ========================================
+   CHAÎNE DE PRODUCTION
+======================================== */
+
+.production-chain {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin: 45px 0 55px;
+    padding: 28px;
+
+    background-color: #173F5D;
+    border-left: 5px solid #D7ECF7;
+    border-radius: 4px;
+}
+
+.production-chain span {
+    display: inline-block;
+
+    padding: 9px 13px;
+
+    color: #FFFFFF;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+
+    background-color: #0F2E45;
+    border-radius: 4px;
+}
+
+.production-chain b {
+    color: #9FD8FF;
+    font-size: 20px;
+}
+
+/* ========================================
+   GALERIES DE COUVERTURES
+======================================== */
+
+.cover-section {
+    margin: 80px 0;
+    padding: 38px 28px;
+
+    background-color: #173F5D;
+    border-radius: 6px;
+}
+
+.cover-section h3 {
+    margin-bottom: 32px;
+
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.cover-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(100px, 145px));
+    gap: 18px;
+    justify-content: center;
+}
+
+.cover-gallery a {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    color: #CDEBFA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.cover-gallery img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 2 / 3;
+
+    object-fit: cover;
+
+    background-color: #0B283E;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 3px;
+
+    transition:
+        transform 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.cover-gallery a:hover img {
+    transform: translateY(-5px);
+
+    box-shadow: 0 13px 22px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-caption {
+    margin: 25px 0 0;
+
+    color: #AEC0CB;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* ========================================
+   CAPTURES DU SITE
+======================================== */
+
+.large-site-figure {
+    max-width: 800px;
+
+    margin: 55px auto;
+}
+
+.large-site-figure img {
+    display: block;
+
+    width: 100%;
+
+    background-color: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 4px;
+}
+
+.narrow-figure {
+    max-width: 660px;
+}
+
+.two-screenshots {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+
+    margin: 55px 0;
+}
+
+.two-screenshots figure {
+    margin: 0;
+}
+
+.two-screenshots img {
+    display: block;
+
+    width: 100%;
+    height: 300px;
+
+    object-fit: contain;
+
+    background-color: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+}
+
+/* ========================================
+   CITATION
+======================================== */
+
+.article-quote {
+    margin: 60px 0;
+    padding: 31px 38px;
+
+    background-color: #173F5D;
+    border-left: 5px solid #9FD8FF;
+}
+
+.article-quote p {
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.article-quote footer {
+    margin-top: 17px;
+
+    color: #B7C7D1;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+/* ========================================
+   FILM
+======================================== */
+
+.film-figure {
+    max-width: 650px;
+
+    margin: 55px auto;
+}
+
+.film-figure img {
+    display: block;
+
+    width: 100%;
+
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 4px;
+}
+
+/* ========================================
+   NOTES DE LA PAGE
+======================================== */
+
+.article-footnotes {
+    margin-top: 100px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media screen and (max-width: 800px) {
+
+    .article-header {
+        margin-bottom: 75px;
+    }
+
+    .media-comparison,
+    .media-comparison.image-right {
+        grid-template-columns: 1fr;
+        gap: 28px;
+
+        padding: 25px;
+    }
+
+    .media-comparison.image-right .comparison-text {
+        order: 2;
+    }
+
+    .media-comparison.image-right .comparison-figure {
+        order: 1;
+    }
+
+    .comparison-figure img {
+        max-height: 500px;
+    }
+
+    .cover-gallery {
+        grid-template-columns: repeat(3, minmax(95px, 140px));
+    }
+
+    .two-screenshots {
+        grid-template-columns: 1fr;
+    }
+
+    .two-screenshots img {
+        height: auto;
+        max-height: 390px;
+    }
+}
+
+@media screen and (max-width: 520px) {
+
+    .article-header h1 {
+        font-size: 31px;
+    }
+
+    .chapter-section > p,
+    .comparison-text p {
+        font-size: 16px;
+        line-height: 1.75;
+        text-align: left;
+    }
+
+    .media-comparison {
+        margin: 50px 0;
+        padding: 20px 16px;
+    }
+
+    .cover-section {
+        padding: 28px 17px;
+    }
+
+    .cover-gallery {
+        grid-template-columns: repeat(2, minmax(90px, 135px));
+    }
+
+    .production-chain {
+        align-items: stretch;
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .production-chain b {
+        transform: rotate(90deg);
+    }
+
+    .article-quote {
+        padding: 25px 22px;
+    }
+
+    .article-quote p {
+        font-size: 18px;
+    }
+}
+
+/* ==========================================================
+   PAGE DÉCOUPAGE ET RYTHME
+========================================================== */
+
+.decoupage-page {
+    max-width: 1080px;
+}
+
+/* ========================================
+   TITRE DE LA PAGE
+======================================== */
+
+.decoupage-header {
+    max-width: 900px;
+
+    margin: 20px auto 110px;
+
+    text-align: center;
+}
+
+.decoupage-number {
+    margin-bottom: 12px;
+
+    color: #9FD8FF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    letter-spacing: 0.25em;
+}
+
+.decoupage-header h1 {
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+/* ========================================
+   SECTIONS ET PARAGRAPHES
+======================================== */
+
+.decoupage-section {
+    max-width: 900px;
+
+    margin: 0 auto 100px;
+}
+
+.decoupage-section > h2 {
+    margin-bottom: 38px;
+    padding-bottom: 14px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 3vw, 33px);
+    font-weight: 500;
+    line-height: 1.3;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.decoupage-section > p,
+.decoupage-analysis-text p {
+    margin-bottom: 27px;
+
+    color: #F7F9FA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.decoupage-section cite {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+/* ========================================
+   IMAGE DE LA LISTE DES ÉPISODES
+======================================== */
+
+.episodes-picture {
+    max-width: 760px;
+
+    margin: 55px auto;
+}
+
+.episodes-picture img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    background-color: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 4px;
+}
+
+.episodes-picture figcaption,
+.decoupage-scroll-figure figcaption {
+    margin-top: 13px;
+
+    color: #B7C7D1;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* ========================================
+   SÉPARATEURS
+======================================== */
+
+.decoupage-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    max-width: 900px;
+
+    margin: 90px auto;
+
+    color: #9FD8FF;
+}
+
+.decoupage-divider span {
+    display: block;
+
+    width: min(250px, 28vw);
+    height: 1px;
+
+    background-color: rgba(255, 255, 255, 0.42);
+}
+
+.decoupage-divider b {
+    color: #9FD8FF;
+
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ========================================
+   BLOCS IMAGE + ANALYSE
+======================================== */
+
+.decoupage-analysis {
+    display: grid;
+    grid-template-columns:
+        minmax(270px, 0.76fr)
+        minmax(0, 1.24fr);
+
+    gap: 48px;
+    align-items: start;
+
+    margin: 65px 0 75px;
+    padding: 34px;
+
+    background-color: #173F5D;
+    border-radius: 6px;
+}
+
+.decoupage-large-analysis {
+    grid-template-columns:
+        minmax(300px, 0.85fr)
+        minmax(0, 1.15fr);
+}
+
+.decoupage-analysis-text {
+    min-width: 0;
+}
+
+.decoupage-analysis-text p:last-child {
+    margin-bottom: 0;
+}
+
+.decoupage-analysis-text em {
+    font-style: italic;
+}
+
+/* ========================================
+   FIGURE DÉFILANTE
+======================================== */
+
+.decoupage-scroll-figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.decoupage-scroll-label {
+    margin: 0 0 10px;
+
+    color: #B7C7D1;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.decoupage-scroll-label span {
+    display: inline-block;
+
+    margin-left: 4px;
+
+    color: #9FD8FF;
+    font-size: 16px;
+
+    animation: decoupage-arrow 1.3s ease-in-out infinite;
+}
+
+@keyframes decoupage-arrow {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(4px);
+    }
+}
+
+/* ========================================
+   CADRE DÉFILANT
+======================================== */
+
+.decoupage-scroll-box {
+    width: 100%;
+    height: 620px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background-color: #000000;
+
+    border: 2px solid rgba(255, 255, 255, 0.72);
+    border-radius: 3px;
+
+    scroll-behavior: smooth;
+    scrollbar-color: #9FD8FF #0B283E;
+    scrollbar-width: thin;
+    overscroll-behavior: contain;
+}
+
+/*
+   Les images restent collées entre elles :
+   aucun espace, aucune marge.
+*/
+
+.decoupage-scroll-box img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+    vertical-align: middle;
+}
+
+/* Barre de défilement */
+
+.decoupage-scroll-box::-webkit-scrollbar {
+    width: 9px;
+}
+
+.decoupage-scroll-box::-webkit-scrollbar-track {
+    background-color: #0B283E;
+}
+
+.decoupage-scroll-box::-webkit-scrollbar-thumb {
+    background-color: #9FD8FF;
+
+    border: 2px solid #0B283E;
+    border-radius: 20px;
+}
+
+/* Navigation au clavier */
+
+.decoupage-scroll-box:focus-visible {
+    outline: 3px solid #F3C969;
+    outline-offset: 3px;
+}
+
+/* ========================================
+   VERSION ÉCRAN MOYEN
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .decoupage-analysis,
+    .decoupage-large-analysis {
+        grid-template-columns:
+            minmax(240px, 0.8fr)
+            minmax(0, 1.2fr);
+
+        gap: 30px;
+        padding: 27px;
+    }
+
+    .decoupage-scroll-box {
+        height: 580px;
+    }
+}
+
+/* ========================================
+   VERSION TABLETTE
+======================================== */
+
+@media screen and (max-width: 760px) {
+
+    .decoupage-header {
+        margin-bottom: 75px;
+    }
+
+    .decoupage-analysis,
+    .decoupage-large-analysis {
+        grid-template-columns: 1fr;
+        gap: 34px;
+
+        padding: 25px 20px;
+    }
+
+    .decoupage-scroll-figure {
+        width: min(100%, 520px);
+
+        margin: 0 auto;
+    }
+
+    .decoupage-scroll-box {
+        height: 600px;
+        max-height: 72vh;
+    }
+
+    .decoupage-analysis-text p {
+        text-align: left;
+    }
+}
+
+/* ========================================
+   VERSION TÉLÉPHONE
+======================================== */
+
+@media screen and (max-width: 520px) {
+
+    .decoupage-header h1 {
+        font-size: 31px;
+    }
+
+    .decoupage-section > p,
+    .decoupage-analysis-text p {
+        font-size: 16px;
+        line-height: 1.75;
+        text-align: left;
+    }
+
+    .decoupage-analysis,
+    .decoupage-large-analysis {
+        margin: 45px 0 55px;
+        padding: 18px 14px;
+    }
+
+    .decoupage-scroll-box {
+        height: 520px;
+        max-height: 70vh;
+
+        border-width: 1px;
+    }
+
+    .decoupage-divider {
+        margin: 65px auto;
+    }
+}
+
+.triple-space {
+    display: block;
+    height: 4.5em;
+}
+
+.four-line-space {
+    display: block;
+    height: 6em;
+}
+
+/* ==========================================================
+   PAGE : FIDÉLISER ET CONSTITUER UN LECTORAT DE MASSE
+========================================================== */
+
+.lectorat-page {
+    max-width: 1080px;
+}
+
+/* ========================================
+   EN-TÊTE
+======================================== */
+
+.lectorat-header {
+    max-width: 900px;
+
+    margin: 20px auto 110px;
+
+    text-align: center;
+}
+
+.lectorat-number {
+    margin-bottom: 12px;
+
+    color: #9FD8FF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    letter-spacing: 0.25em;
+}
+
+.lectorat-header h1 {
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+/* ========================================
+   SECTIONS ET PARAGRAPHES
+======================================== */
+
+.lectorat-section {
+    max-width: 900px;
+
+    margin: 0 auto 100px;
+}
+
+.lectorat-section > h2 {
+    margin-bottom: 38px;
+    padding-bottom: 14px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 3vw, 33px);
+    font-weight: 500;
+    line-height: 1.3;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.lectorat-section > p,
+.comments-analysis-text p {
+    margin-bottom: 27px;
+
+    color: #F7F9FA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.lectorat-section cite {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+/* ========================================
+   SÉPARATEURS
+======================================== */
+
+.lectorat-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    max-width: 900px;
+
+    margin: 90px auto;
+
+    color: #9FD8FF;
+}
+
+.lectorat-divider span {
+    display: block;
+
+    width: min(250px, 28vw);
+    height: 1px;
+
+    background-color: rgba(255, 255, 255, 0.42);
+}
+
+.lectorat-divider b {
+    color: #9FD8FF;
+
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ========================================
+   COMMENTAIRES : TEXTE À GAUCHE,
+   IMAGE À DROITE
+======================================== */
+
+.comments-analysis {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.08fr)
+        minmax(280px, 0.92fr);
+
+    gap: 48px;
+    align-items: center;
+
+    margin: 60px 0 70px;
+    padding: 34px;
+
+    background-color: #173F5D;
+    border-radius: 6px;
+}
+
+.comments-analysis-text {
+    min-width: 0;
+}
+
+.comments-analysis-text p {
+    margin: 0;
+}
+
+.comments-figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.comments-figure img {
+    display: block;
+
+    width: 100%;
+    max-height: 600px;
+
+    object-fit: contain;
+
+    background-color: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 4px;
+}
+
+.comments-figure figcaption {
+    margin-top: 13px;
+
+    color: #B7C7D1;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* ========================================
+   TABLETTE
+======================================== */
+
+@media screen and (max-width: 760px) {
+
+    .lectorat-header {
+        margin-bottom: 75px;
+    }
+
+    .comments-analysis {
+        grid-template-columns: 1fr;
+        gap: 34px;
+
+        padding: 25px 20px;
+    }
+
+    .comments-analysis-text {
+        order: 2;
+    }
+
+    .comments-figure {
+        order: 1;
+
+        width: min(100%, 520px);
+
+        margin: 0 auto;
+    }
+
+    .comments-analysis-text p {
+        text-align: left;
+    }
+}
+
+/* ========================================
+   TÉLÉPHONE
+======================================== */
+
+@media screen and (max-width: 520px) {
+
+    .lectorat-header h1 {
+        font-size: 31px;
+    }
+
+    .lectorat-section > p,
+    .comments-analysis-text p {
+        font-size: 16px;
+        line-height: 1.75;
+        text-align: left;
+    }
+
+    .comments-analysis {
+        margin: 45px 0 55px;
+        padding: 18px 14px;
+    }
+
+    .lectorat-divider {
+        margin: 65px auto;
+    }
+}
+
+/* ==========================================================
+   PAGE DE CONCLUSION
+========================================================== */
+
+.conclusion-page {
+    max-width: 1080px;
+}
+
+/* ========================================
+   EN-TÊTE
+======================================== */
+
+.conclusion-header {
+    max-width: 900px;
+
+    margin: 20px auto 110px;
+
+    text-align: center;
+}
+
+.conclusion-label {
+    margin-bottom: 12px;
+
+    color: #9FD8FF;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+}
+
+.conclusion-header h1 {
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+/* ========================================
+   TEXTE DE CONCLUSION
+======================================== */
+
+.conclusion-section {
+    max-width: 900px;
+
+    margin: 0 auto;
+}
+
+.conclusion-section > p,
+.conclusion-opening p {
+    margin-bottom: 27px;
+
+    color: #F7F9FA;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.conclusion-section cite,
+.bibliography cite,
+.blackbox-figure cite {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+/* ========================================
+   RÉPONSE À LA PROBLÉMATIQUE
+======================================== */
+
+.conclusion-answer {
+    position: relative;
+
+    margin: 65px 0;
+    padding: 38px 42px;
+
+    overflow: hidden;
+
+    background-color: #173F5D;
+    border: 1px solid rgba(159, 216, 255, 0.4);
+    border-left: 6px solid #9FD8FF;
+    border-radius: 6px;
+
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.17);
+}
+
+.conclusion-answer::before {
+
+}
+
+.conclusion-answer p {
+    position: relative;
+    z-index: 1;
+
+    margin: 0;
+
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    line-height: 1.75;
+    text-align: left;
+}
+
+/* ========================================
+   OUVERTURE
+======================================== */
+
+.conclusion-opening {
+    margin-top: 70px;
+    padding-top: 38px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.conclusion-opening h2 {
+    margin-bottom: 27px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.conclusion-opening .opening-question {
+    margin-top: 39px;
+    margin-bottom: 0;
+    padding: 25px 30px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.65;
+    text-align: center;
+
+    background-color: rgba(23, 63, 93, 0.78);
+    border-radius: 5px;
+}
+
+/* ========================================
+   SÉPARATEUR
+======================================== */
+
+.conclusion-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    max-width: 900px;
+
+    margin: 95px auto;
+
+    color: #9FD8FF;
+}
+
+.conclusion-divider span:first-child,
+.conclusion-divider span:last-child {
+    width: min(230px, 27vw);
+    height: 1px;
+
+    background-color: rgba(255, 255, 255, 0.42);
+}
+
+.conclusion-divider span:not(:first-child):not(:last-child),
+.conclusion-divider b {
+    color: #9FD8FF;
+
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* ========================================
+   ILLUSTRATION BLACKBOX
+======================================== */
+
+.blackbox-figure {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.blackbox-figure img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 5px;
+
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+}
+
+.blackbox-figure figcaption {
+    margin-top: 18px;
+
+    color: #C4D1D9;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.blackbox-figure figcaption a {
+    display: inline-block;
+
+    margin-top: 6px;
+
+    color: #9FD8FF;
+
+    text-underline-offset: 3px;
+}
+
+.blackbox-figure figcaption a:hover {
+    color: #FFFFFF;
+}
+
+/* ========================================
+   BIBLIOGRAPHIE
+======================================== */
+
+.bibliography {
+    max-width: 900px;
+
+    margin: 0 auto;
+}
+
+.bibliography-header {
+    margin-bottom: 58px;
+
+    text-align: center;
+}
+
+.bibliography-header p {
+    margin-bottom: 10px;
+
+    color: #9FD8FF;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+}
+
+.bibliography-header h2 {
+    color: #FFFFFF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(29px, 3.5vw, 41px);
+    font-weight: 500;
+}
+
+.bibliography-category {
+    margin-bottom: 58px;
+    padding: 31px 35px;
+
+    background-color: rgba(23, 63, 93, 0.76);
+    border-radius: 6px;
+}
+
+.bibliography-category h3 {
+    margin-bottom: 27px;
+    padding-bottom: 13px;
+
+    color: #D7ECF7;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 500;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.26);
+}
+
+.bibliography-category ul {
+    padding: 0;
+
+    list-style: none;
+}
+
+.bibliography-category li {
+    position: relative;
+
+    margin-bottom: 25px;
+    padding-left: 23px;
+
+    color: #E8EEF2;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.78;
+}
+
+.bibliography-category li:last-child {
+    margin-bottom: 0;
+}
+
+.bibliography-category li::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    color: #9FD8FF;
+
+    content: "◆";
+
+    font-size: 10px;
+}
+
+.bibliography-category strong {
+    color: #FFFFFF;
+}
+
+.bibliography-category a {
+    color: #9FD8FF;
+
+    overflow-wrap: anywhere;
+    text-underline-offset: 3px;
+}
+
+.bibliography-category a:hover {
+    color: #FFFFFF;
+}
+
+/* ========================================
+   TABLETTE
+======================================== */
+
+@media screen and (max-width: 760px) {
+
+    .conclusion-header {
+        margin-bottom: 75px;
+    }
+
+    .conclusion-answer {
+        padding: 30px 27px;
+    }
+
+    .conclusion-answer p {
+        font-size: 19px;
+    }
+
+    .bibliography-category {
+        padding: 27px 24px;
+    }
+}
+
+/* ========================================
+   TÉLÉPHONE
+======================================== */
+
+@media screen and (max-width: 520px) {
+
+    .conclusion-header h1 {
+        font-size: 31px;
+    }
+
+    .conclusion-section > p,
+    .conclusion-opening p {
+        font-size: 16px;
+        line-height: 1.75;
+        text-align: left;
+    }
+
+    .conclusion-answer {
+        margin: 45px 0;
+        padding: 25px 20px;
+    }
+
+    .conclusion-answer p {
+        font-size: 18px;
+        line-height: 1.65;
+    }
+
+    .conclusion-opening h2 {
+        font-size: 26px;
+    }
+
+    .conclusion-opening .opening-question {
+        padding: 22px 18px;
+
+        font-size: 18px;
+    }
+
+    .conclusion-divider {
+        margin: 70px auto;
+    }
+
+    .bibliography-category {
+        margin-bottom: 38px;
+        padding: 23px 18px;
+    }
+
+    .bibliography-category h3 {
+        font-size: 21px;
+    }
+
+    .bibliography-category li {
+        padding-left: 19px;
+
+        font-size: 14px;
+    }
+}
